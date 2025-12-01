@@ -1,0 +1,79 @@
+.crousal{
+    background-color: aqua;
+    width: 1200px;
+    height: 400px;
+    margin-left: 70px;
+    margin-top: 40px;
+    border-radius: 40px;
+    background-image: url(https://img.freepik.com/free-vector/gradient-business-linkedin-banner_23-2150091566.jpg?semt=ais_hybrid&w=740&q=80);
+    background-repeat: no-repeat;
+    background-position: none;
+    background-size: cover;
+}
+.round-pic{
+    background-color: rgb(0, 0, 0);
+    width: 300px;
+    height: 300px;
+    margin-top: 140px;
+    border-radius: 50%;
+    background-image: url(https://itconcepts.tech/wp-content/uploads/2024/01/1761893.png);
+     background-repeat: no-repeat;
+    background-position: none;
+    background-size: cover;
+}
+.hi{
+    margin-top: 220px;
+    background-color: rgb(39, 39, 39);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+.h1s{
+    margin-top: 180px;
+}
+.p1s{
+    margin-top: 40px;
+}
+.btn{
+    background-color: grey;
+    border-radius: 20px;
+    margin-top: 30px;
+
+}
+.hui{
+    text-align: center;
+    margin-top: 100px;
+}
+.div-1{
+    background-color: blue;
+    width: 450px;
+    margin-top: 60px;
+    height: 250px;
+    border-radius: 30px;
+    background-image: url(https://framerusercontent.com/images/NTxG2iazB72Rm3Bzf9YJgbkdE.png);
+      background-repeat: no-repeat;
+    background-position: none;
+    background-size: cover;
+
+}
+.h1ss{
+    margin-top: 100px;
+}
+.card{
+    margin-top: 40px;
+}
+.btnn{
+            margin-top: 20px;
+            
+        }
+        .contact-form{
+            width: 450px;
+            margin-left: 300px;
+            border: 2px solid rgb(209, 209, 209);
+            padding: 25px;
+            border-radius: 20px;
+            background-color: rgb(230, 230, 230);
+            margin-top: 20px;
+            
+
+        }
